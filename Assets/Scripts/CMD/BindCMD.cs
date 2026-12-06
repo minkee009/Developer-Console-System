@@ -328,7 +328,7 @@ namespace SPTr.CMD
 
                 _bindingDic.Remove(currentKey);
                 Debug.Log($"{currentKey} 바인딩이 해제되었습니다.");
-            }, "/사용자 키 바인딩을 해제합니다. \n- unbind <사용자 키> \n- unbind all");
+            }, "사용자 키 바인딩을 해제합니다. \n- unbind <사용자 키> \n- unbind all");
 
 
         public static void InvokeBinding()
