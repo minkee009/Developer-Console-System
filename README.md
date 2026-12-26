@@ -4,6 +4,7 @@
 
 <div align="center"> 
   <img src="https://img.shields.io/badge/version-1.4.1c-green" /> 
+  <img src="https://img.shields.io/badge/Unity-2021.3.18f1%2B-black?logo=unity" /> 
   <img src="https://img.shields.io/badge/license-MIT-yellow" /> 
 </div>
 
@@ -23,6 +24,11 @@ Prefab폴더에 있는 콘솔 시스템 프리펩을 프로젝트 씬에 드래�
 또한 사용자는 C# 정적 클래스를 만들어 콘솔 시스템에서 사용할 명령어를 등록시킬 수 있습니다. 
 
 해당하는 예제는 깃허브 프로젝트 및 배포된 유니티패키지 내부에 Demo/Scripts 폴더에서 확인하실 수 있습니다.
+
+## 요구 사항
+- Unity 2021.3.18f1 이상, 2022 버전은 2022.2.5f1 이상 (개발 환경: 2022.3.62f3)
+- 필요 패키지: Unity UI
+- 입력 방식: Input Manager(Legacy), Input System 모두 지원 (Input System 패키지는 선택 사항)
 
 ## 일반 사용법
 ```csharp
