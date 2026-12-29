@@ -26,9 +26,8 @@ Prefab폴더에 있는 콘솔 시스템 프리펩을 프로젝트 씬에 드래�
 해당하는 예제는 깃허브 프로젝트 및 배포된 유니티패키지 내부에 Demo/Scripts 폴더에서 확인하실 수 있습니다.
 
 ## 요구 사항
-- Unity 2021.3.18f1 이상, 2022 버전은 2022.2.5f1 이상 (개발 환경: 2022.3.62f3)
-- 필요 패키지: Unity UI
-- 입력 방식: Input Manager(Legacy), Input System 모두 지원 (Input System 패키지는 선택 사항)
+- C# 9.0 이상을 사용하는 유니티 버전, (Unity 2021.3.18f1, 2022.2.5f1 이상)
+- 입력 방식: Input Manager(Legacy), Input System 모두 지원
 
 ## 일반 사용법
 ```csharp
@@ -58,7 +57,7 @@ static void TestCommand(bool isTrue) {  }
 static void TestCommand(bool isTrue) {  }
 ```
 콘솔 시스템 내부에는 상태플래그가 존재합니다. 이는 DevConsole.cs에 하드코딩되어 있으며 개발자가 상태를 직접 수정할 수 있습니다.
-이 상태플래그를 통해 콘솔 시스템은 명령어에 붙은 실행플래그를 읽고 실행시킬 수 있냐 없냐를 판단합니다.
+이 상태플래그를 통해 콘솔 시스템은 명령어에 붙은 실행플래그와 시스템 내부 상태플래그를 확인한 뒤 명령어의 실행을 결정합니다.
 이런 명령어의 실행플래그는 ConCmd 세번째 인자에서 설정이 가능합니다.
 
 3. 추적값 (TrakingValue)
